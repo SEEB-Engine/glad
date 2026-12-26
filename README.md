@@ -29,3 +29,10 @@ int main()
     printf("GL %d.%d\n", GLAD_VERSION_MAJOR(version), GLAD_VERSION_MINOR(version));
 }
 ```
+
+## Permalinks
+
+Here are permalinks to the generated versions of glad used in this project.
+
+- Debug: https://gen.glad.sh/#generator=c&api=gl%3D4.6&profile=gl%3Dcore%2Cgles1%3Dcommon&options=ALIAS%2CDEBUG
+- Release: https://gen.glad.sh/#generator=c&api=gl%3D4.6&profile=gl%3Dcore%2Cgles1%3Dcommon&options=ALIAS
